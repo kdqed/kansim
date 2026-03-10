@@ -14,7 +14,7 @@ When simulation is code:
 
 - **It is auditable.** Anyone can read, review, and challenge the assumptions.
 - **It is reproducible.** Run the same model anywhere, any time, and get the same results.
-- **It is version-controlled.** Every change is tracked. You can see who changed what and why.
+- **It can be version-controlled.** Every change is tracked. You can see who changed what and why.
 - **It is composable.** Models can import each other, share logic, and be tested like software.
 - **It is free.** No license fees. No vendor lock-in. No expiry dates.
 
@@ -24,7 +24,7 @@ Science and engineering move faster when knowledge is shared. Simulation tooling
 
 ## Why code beats a GUI
 
-GUI simulation tools are approachable but they impose a ceiling. As models grow in complexity, the visual interface becomes the bottleneck — hard to navigate, impossible to diff, and painful to automate.
+GUI simulation tools are approachable but they impose a ceiling. As models grow in complexity, the visual interface becomes the bottleneck: hard to navigate, impossible to diff, and painful to automate.
 
 Code has no such ceiling.
 
@@ -56,6 +56,12 @@ This is the entire model. It fits in a code review. It runs in CI. It can be par
 
 ```bash
 pip install kansim
+```
+
+Or 
+
+```bash
+uv add kansim
 ```
 
 Or clone and run examples directly with [uv](https://github.com/astral-sh/uv):
@@ -211,7 +217,7 @@ The AI will return a complete, runnable Python file.
 |---|---|
 | `examples/startup_runway.py` | Startup cash runway under uncertain growth and events |
 | `examples/poker_hand_equity.py` | Heads-up poker equity over 10,000 deals |
-| `examples/water_treatment.py` | Water treatment plant throughput and cost |
+| `examples/water_treatment_plant.py` | Water treatment plant throughput and cost |
 
 ---
 
